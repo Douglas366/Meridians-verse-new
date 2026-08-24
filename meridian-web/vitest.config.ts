@@ -8,11 +8,16 @@ export default defineConfig({
     environment: 'jsdom',
     globals: true,
     setupFiles: ['./vitest.setup.ts'],
-    include: ['hooks/**/*.{test,spec}.{ts,tsx}', 'components/**/*.{test,spec}.{ts,tsx}'],
+    include: [
+      'hooks/**/*.{test,spec}.{ts,tsx}',
+      'components/**/*.{test,spec}.{ts,tsx}',
+      'lib/**/*.{test,spec}.{ts,tsx}',
+      'models/**/*.{test,spec}.{ts,tsx}',
+    ],
   },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './'),
     },
   },
-});
+}
